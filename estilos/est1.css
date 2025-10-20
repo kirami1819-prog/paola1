@@ -1,0 +1,32 @@
+*{margin: 0px;padding: 0px;}
+.padre{
+    background-color:chartreuse;
+    padding: 5px;
+    margin: 5px;
+    height: 550px;
+}
+.titulo{
+    background-color: cadetblue;
+    margin: 5px;
+    height: 15%;
+}
+.titulo li{
+    display: inline;
+    text-decoration: none;
+}
+.contenido{
+    background-color: cadetblue;
+    margin: 5px;
+    height: 60%;
+    text-align: center;
+}
+.pie{
+    background-color: cadetblue;
+    margin: 5px;
+    height: 10%;
+}
+img{
+    text-align: center;
+    width: 300px;
+    height: 200px;
+}
